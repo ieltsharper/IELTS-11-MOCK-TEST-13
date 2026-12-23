@@ -1,0 +1,417 @@
+{
+ "passages": [
+  {
+   "n": 1,
+   "title": "Save the Turtles",
+   "sub": "",
+   "paras": [
+    {
+     "l": "A",
+     "t": "Leatherback turtles follow the general sea turtle body plan of having a large, flattened, round body with two pairs of very large flippers and a short tail. Like other sea turtles, the leatherback’s flattened forelimbs are specially adapted for swimming in the open ocean. Claws are noticeably absent from both pairs of flippers. The leatherback’s flippers are the largest in proportion to its body among the extant sea turtles. Leatherback front flippers can grow up to 2.7 meters in large specimens, the largest flippers (even in comparison to its body) of any sea turtle. As the last surviving member of its family, the leatherback turtle has several distinguishing characteristics that differentiate it from other sea turtles. Its most notable feature is that it lacks the bony carapace of the other extant sea turtles."
+    },
+    {
+     "l": "B",
+     "t": "During the past month, four turtles have washed up along Irish coasts from Wexford to Kerry. These turtles are more typical of warmer waters when they stray off course. It is likely that they may have originated from Florida, America. Two specimens have been taken to Coastal and Marine Resources Centre, University College Cork, where a necropsy will be conducted to establish their age, sex and their exact origin. During this same period, two Leatherback turtles were found in Scotland, and a rare Kemp’s Ridley turtle was found in Wales, thus making it an exceptional month for stranded turtles in Ireland and the UK."
+    },
+    {
+     "l": "C",
+     "t": "Actually, there has been extensive research conducted regarding the sea turtles’ abilities to return to their nesting regions and sometimes exact locations from hundreds of miles away. In the water, their path is greatly affected by powerful currents. Despite their limited vision, and lack of landmarks in the open water, turtles are able to retrace their migratory paths. Some explanations of this phenomenon have found that sea turtles can detect the angle and intensity of the earth’s magnetic fields."
+    },
+    {
+     "l": "D",
+     "t": "However, leatherback turtles are not normally found in Irish waters, because water temperatures here are far too cold for their survival. Instead, adult Leatherback prefer the warmer waters of the Mediterranean, the Caribbean and North America’s east coast. The four turtles that were found have probably originated from North America. However it will require genetic analysis to confirm this assumption. It is thought that after leaving their nesting beach as hatchlings, these tiny turtles enter the North Atlantic Gyre that takes them from America, across to Europe, down towards North Africa, before being transported back again to America via a different current. This remarkable round trip may take many years during which these tiny turtles grow by several centimeters a year. Leatherback may circulate around the North Atlantic several times before they settle in the coastal waters of Florida or the Caribbean."
+    },
+    {
+     "l": "E",
+     "t": "These four turtles were probably on their way around the Atlantic when they strayed a bit too far north from the Gulf Stream. Once they did, their fate was sealed, as the cooler waters of the North East Atlantic are too cold for Leatherback, unlike some other turtles which have many anatomical and physiological adaptations to enable them to swim in different seas. Once in cool waters, the body of a Leatherback begins to shut down as they get ‘cold stunned’, then get hypothermia and die."
+    },
+    {
+     "l": "F",
+     "t": "Leatherbacks are in imminent danger of extinction. A critical factor is the harvesting of eggs from nests. Valued as a food delicacy, Leatherback eggs are falsely touted to have aphrodisiacal properties in some cultures. The Leatherback, unlike the Green Sea turtles, is not often killed for its meat; however, the increase in human populations coupled with the growing black market trade has escalated their egg depletion. Other critical factors causing the leatherbacks’ decline are pollution such as plastics – leatherbacks eat this debris thinking it is jellyfish; fishing practices such as longline fishing and gill nets, and development on habitat areas. Scientists have estimated that there are only about 35,000 Leatherback turtles in the world."
+    },
+    {
+     "l": "G",
+     "t": "We are often unable to understand the critical impact a species has on the environment – that is, until that species becomes extinct. Even if we do not know the role a creature plays in the health of the environment, past lessons have taught us enough to know that every animal and plant is an important link in the integral chain of nature. Some scientists now speculate that the Leatherback may play an important role in the recovery of diminishing fish populations. Since the Leatherback consumes its weight in jellyfish per day, it helps to keep jellyfish populations in check. Jellyfish consume large quantities of fish larvae. The rapid decline in Leatherback populations over the last 50 years has been accompanied by a significant increase in jellyfish and a marked decrease in fish in our oceans. Saving sea turtles is an International endeavor."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "box",
+     "from": 1,
+     "to": 6,
+     "head": "Questions 1–6",
+     "instr": [
+      "<em>Choose the most suitable heading for paragraphs </em><strong><em>B-G </em></strong><em>from the list of headings below.</em>",
+      "<em>Write appropriate number </em><strong><em>(i-x) </em></strong><em>in boxes 1-6 on your answer sheet.</em>",
+      "<strong><em>NB </em></strong><em>There are more headings than paragraphs, so you will not use them all.</em>"
+     ],
+     "boxTitle": "List of Headings",
+     "options": {
+      "i": "Sea turtles are found in unusual locations",
+      "ii": "Unique features of the Leatherbacks",
+      "iii": "The Leatherback’s contribution",
+      "iv": "Methods used for routes tracking",
+      "v": "Predict the migration routes",
+      "vi": "Remains multiplicity within the species",
+      "vii": "The progress of hatching",
+      "viii": "The fate of the lost turtles",
+      "ix": "How trips suppose to look like?",
+      "x": "Factors leading to population decline"
+     },
+     "items": [
+      {
+       "n": 1,
+       "t": "Paragraph <strong>B</strong>"
+      },
+      {
+       "n": 2,
+       "t": "Paragraph <strong>C</strong>"
+      },
+      {
+       "n": 3,
+       "t": "Paragraph <strong>D</strong>"
+      },
+      {
+       "n": 4,
+       "t": "Paragraph <strong>E</strong>"
+      },
+      {
+       "n": 5,
+       "t": "Paragraph <strong>F</strong>"
+      },
+      {
+       "n": 6,
+       "t": "Paragraph <strong>G</strong>"
+      }
+     ],
+     "after": false
+    },
+    {
+     "type": "html",
+     "from": 7,
+     "to": 13,
+     "head": "Questions 7–13",
+     "instr": [
+      "<em>Choose words from the passage to answer the questions 7-13. Write </em><strong><em>NO MORE THAN THREE WORDS </em></strong><em>for each answer.</em>"
+     ],
+     "html": "<p class=\"short-q\">How many Leatherback turtles are there in the world?</p><p>[[7]]</p><p class=\"short-q\">What is the most noticeable difference between other sea turtles and leatherbacks?</p><p>[[8]]</p><p class=\"short-q\">What caused leatherback turtles to die in Irish waters?</p><p>[[9]]</p><p class=\"short-q\">Where did the four turtles probably come from?</p><p>[[10]]</p><p class=\"short-q\">By which means can sea turtles retrace their migratory paths?</p><p>[[11]]</p><p class=\"short-q\">For what purpose are Green Sea turtles killed by people?</p><p>[[12]]</p><p class=\"short-q\">What kind of species will benefit from a decline in Leatherback population?</p><p>[[13]]</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "What’s happening to our food?",
+   "sub": "Is the way we produce and process food making it less nourishing than in our grandparents’ day?",
+   "paras": [
+    {
+     "l": "A",
+     "t": "We now know a lot about what food does to the body and the importance of a healthy diet. But what if modern intensive farming methods have affected the mineral and vitamin content of what we eat? Donald Davis, at the University of Texas, has found notable declines in nutrients in crops including tomatoes, eggplants and squash. Davis blames agricultural practices that emphasise quantity over quality. High-yielding crops produce more food, more rapidly, but they can’t make or absorb nutrients at the same pace, so the nutrition is diluted. ‘It’s like taking a glass of orange juice and adding water to it. If you do that, the concentration of nutrients that was in the original juice drops,’ he says. But the idea that modern farming produces less nourishing crops remains controversial, since nutrient levels can vary widely according to the variety of plant, the year of harvest and the time of harvest."
+    },
+    {
+     "l": "B",
+     "t": "But intensive farming has also led to a huge increase in food supply, which has undoubtedly had a positive effect on our diet and health. ‘Evidence suggests that some nutrients have fallen, particularly trace elements such as copper in vegetables,’ says Paul Finglas, at the Institute of Food Research in Norwich. ‘Foods are now bred for yield, and not necessarily nutritional composition. But I don’t think that is a problem, because we eat a wider range of foods today than we did 10 years ago, let alone 40 years ago’. Eric Decker, professor of food science at the University of Massachusetts in Amherst, agrees. If nutrients are declining, the losses are insignificant, he says. ‘Over the last century, lifespans have got longer, people are bigger and stronger, and a lot of that has to do with the food supply being better.’ Even Davis agrees that any differences in nutrient levels are relatively small. ‘Despite their declines, fruit and vegetables are still our richest source of many nutrients, and you can make up for it by eating more,’ he says. ‘But we know that many people don’t get the recommended amounts of nutrients such as iron, magnesium, and calcium. They aren’t overt deficiencies in the usual sense, but they increase susceptibility to lots of different problems.’"
+    },
+    {
+     "l": "C",
+     "t": "In addition to changes in its production, food is being transported for ever-increasing distances. Fruit and vegetables in supermarkets might look shiny and fresh, but often they were picked several days earlier. Some nutrients, particularly vitamin C and folic acid, begin to deteriorate as soon as picking happens, but manufacturers can take action to minimise this. ‘Lots of these reactions are driven by enzymes,’ says Carol Wagstaff, from the University of Reading, UK, who points out that chilling is the best way of slowing down such reactions. That said, if you are choosing between organic fruit or vegetables from a distant country or locally grown, non-organic ones, always opt for home-grown, she says. ‘From a nutritional standpoint, go for the shortest possible supply chain rather than the production method.’"
+    },
+    {
+     "l": "",
+     "t": "Many kinds of mass-produced fruit and veg – most famously tomatoes – are harvested unripe before being transported to supermarkets. Wagstaff agrees that this may cause some loss of flavor, compared with a tomato that you have grown at home, and left on the plant until it’s absolutely ready to eat. ‘But there’s no way you could do that at a commercial level, because of the bruising and other types of damage that would occur if ripe fruits were transported through a typical supply chain,’ she says. In addition, each method of shipping and storing foods has different effects on the compounds they contain. Vitamin C, for example, breaks down in the dark, whereas glucosinolates – found in vegetables like cabbage – deplete in the light."
+    },
+    {
+     "l": "D",
+     "t": "Surprisingly, frozen fruit and vegetables are often nutritionally better than fresh. ‘Frozen peas are much more nutritious than those you buy ready to shell,’ says Catherine Collins, principal dietician at St George’s Hospital in London. What’s more, frozen foods often have fewer additives. ‘Freezing is a preservative,’ she says. Similarly, processing has become a maligned word in the context of food, but there are some cases where it enhances a food’s health benefits. For example, lycopene – a compound tomatoes are rich in, and which has been shown to protect against certain diseases – is much more readily absorbed by humans from tomato paste than fresh tomatoes. A recent trend is the sale of ‘fresh-cut’ fruit and vegetables – peeled potatoes, ready chopped carrots and bagged salads. One in five adults in the UK regularly buys fruit and vegetables in this form every week, according to market research firm Mintel. Surely this cutting and peeling speeds up the degradation of nutrients? ‘There is a chance that ready prepared vegetables may have a lower content of some vitamins,’ says Judy Buttriss, of the British Nutrition Foundation in London. ‘But if their availability means that such vegetables are consumed in greater quantities, then the net effect is beneficial.’"
+    },
+    {
+     "l": "E",
+     "t": "The bottom line is that although aspects of today’s food production, processing and storage might make what we eat a bit less nutritious, they are also making foods more available – and this is far more important. ‘The most important thing you can do is eat more fruits, vegetables and wholegrains, and cut down on highly refined, processed foods, vegetable oils and added sugars,’ says Davis. He believes this will make a far greater difference to us than worrying about growing methods and transportation."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "select",
+     "from": 14,
+     "to": 18,
+     "head": "Questions 14–18",
+     "instr": [
+      "Reading Passage 2 has 5 sections, A - E.",
+      "Which section contains the following information?",
+      "Write the correct letter, A - E, in boxes 14 - 18 below.",
+      "<strong>NB</strong> You may use any letter more than once."
+     ],
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "items": [
+      {
+       "n": 14,
+       "t": "an admission that if one type of food is harvested too soon, its taste may be affected"
+      },
+      {
+       "n": 15,
+       "t": "the view that there is not a great difference between the quantity of nutrients in our food now and in the past"
+      },
+      {
+       "n": 16,
+       "t": "a comparison which illustrates why developments in agriculture may reduce the amounts of nutrients in foods"
+      },
+      {
+       "n": 17,
+       "t": "a warning that customers could be deceived by the attractive appearance of a fruit or vegetable"
+      },
+      {
+       "n": 18,
+       "t": "evidence of the popularity of a new development in food processing which aims to save customers trouble"
+      }
+     ]
+    },
+    {
+     "type": "box",
+     "from": 19,
+     "to": 22,
+     "head": "Questions 19–22",
+     "instr": [
+      "Look at the following statements (Questions 19 - 22) and the list of people below.",
+      "Match each statement with the correct person, <strong>A - F.</strong>",
+      "Write the correct letter, <strong>A - F</strong>, in boxes <strong>19 - 22</strong> below."
+     ],
+     "boxTitle": "List of people",
+     "options": {
+      "A": "Donald Davis",
+      "B": "Paul Finglas",
+      "C": "Eric Decker",
+      "D": "Carol Wagstaff",
+      "E": "Catherine Collins",
+      "F": "Judy Buttriss"
+     },
+     "items": [
+      {
+       "n": 19,
+       "t": "People are more likely to become ill if they have low levels of some nutrients."
+      },
+      {
+       "n": 20,
+       "t": "Making healthy foods easy to cook may be more important than their vitamin content."
+      },
+      {
+       "n": 21,
+       "t": "An improved diet has made people nowadays live longer and be healthier than in the past."
+      },
+      {
+       "n": 22,
+       "t": "People’s diets are more varied now than they were in the past."
+      }
+     ],
+     "after": false
+    },
+    {
+     "type": "html",
+     "from": 23,
+     "to": 26,
+     "head": "Questions 23–26",
+     "instr": [
+      "Complete the summary below.",
+      "Choose <strong>ONE WORD ONLY</strong> from the text for each answer.",
+      "Write your answers in boxes <strong>23 - 26</strong> below."
+     ],
+     "html": "<p class=\"n-title\"><strong>Food transportation</strong></p><p>In order to prevent loss of nutrients when transporting fruit and vegetables, chilling is used to slow down the effect that [[23]] have on them.</p><p>Some foods, such as tomatoes, must be picked before they are ripe to avoid problems such as [[24]] during transportation.</p><p>Other foods, such as cabbage, lose nutrients when kept in the [[25]]. Vegetables such as [[26]], which are picked fresh and transported to the supermarket, may be less nutritious than those which are frozen.</p>"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "When people are ‘deaf’ to music",
+   "sub": "",
+   "paras": [
+    {
+     "l": "A",
+     "t": "Music has long been considered a uniquely human concept. In fact, most psychologists agree that music is a universal human instinct. Like any ability, however, there is great variation in people’s musical competence. For every brilliant pianist in the world, there are several people we refer to as ‘tone deaf’. It is not simply that people with tone deafness (or ‘amusia’) are unable to sing in tune, they are also unable to discriminate between tones or recognize familiar melodies. Such a ‘disorder’ can occur after some sort of brain damage, but recently research has been undertaken in an attempt to discover the cause of congenital amusia (when people are born with the condition), which is not associated with any brain damage, hearing problems, or lack of exposure to music."
+    },
+    {
+     "l": "B",
+     "t": "According to the research of Dr. Isabelle Peretz of the University of Montreal, amusia is more complicated than the inability to distinguish pitches. An amusic (a person who has the condition of amusia) can distinguish between two pitches that are far apart, but cannot tell the difference between intervals smaller than a half step on the Western diatonic scale, while most people can easily distinguish differences smaller than that. When listening to melodies which have had a single note altered so that it is out of key with the rest of the melody, amusics do not notice a problem. As would be expected, amusics perform significantly worse at singing and tapping a rhythm along with a melody than do non-amusics."
+    },
+    {
+     "l": "C",
+     "t": "The most fascinating aspect of amusia is how specific to music it is. Because of music’s close ties to language, it might be expected that a musical impairment may be caused by a language impairment. Studies suggest, however, that language and music ability are independent of one another. People with brain damage in areas critical to language are often still able to sing, despite being unable to communicate through speech. Moreover, while amusics show deficiencies in their recognition of pitch differences in melodies, they show no difficulties recognising pitch differences in speech. Speakers of tonal languages, such as Chinese, do not report having any difficulty discriminating between words that differ only in their intonation. The linguistic cues inherent in speech make discrimination of meaning much easier for amusics. Amusics are also successful most of the time at detecting the mood of a melody, can identify a speaker based on his or her voice, and can discriminate and identify environmental sounds."
+    },
+    {
+     "l": "D",
+     "t": "Recent work has been focused on locating the part of the brain that is responsible for amusia. The temporal lobes of the brain, the location of the primary auditory cortex, have been considered. It has long been believed that the temporal lobes, especially the right temporal lobe, are most active when processing musical activity, so any musical disability should logically stem from here as well. Because it has been shown that there is no hearing deficit in amusia, researchers moved on to the temporal neocortex, which is where more sophisticated processing of musical cues was thought to take place. New studies, however, have suggested that the deficits in amusics are located outside the auditory cortex. Brain scans of amusics do not show any reaction at all to differences smaller than a half step, when changes in tones are large, their brains overreact, showing twice as much activity on the right side of the brain as a normal brain hearing the same thing. These differences do not occur in the auditory cortex, indicating again that the deficits of amusia lie mostly in higher processing of melodies."
+    },
+    {
+     "l": "E",
+     "t": "So what does this all mean? Looking only at the research of Peretz in the field of neuropsychology of music, it would appear that amusia is some sort of disorder. As a student of neurobiology, however, I am skeptical. Certainly the studies by Peretz that have found significant differences between the brains of so-called amusics and normal brains are legitimate. The more important question now becomes one of normality. Every trait from skin color to intelligence to mood exists on a continuum - there is a great idea of variation from one extreme to the other. Just because we recognize that basic musical ability is something that the vast majority of people have, this doesn’t mean that the lack of it is abnormal."
+    },
+    {
+     "l": "F",
+     "t": "What makes an amusia worse off than a musical prodigy? Musical ability is culturally valued, and may have been a factor in survival at one point in human history, but it does not seem likely that it is being selected for on an evolutionary scale any longer. Darwin believed that music was adaptive as a way of finding a mate, but who needs to be able to sing to find a partner in an age when it is possible to express your emotions through a song on your iPod?"
+    },
+    {
+     "l": "G",
+     "t": "While the idea of amusia is interesting, it seems to be just one end of the continuum of innate musical ability. Comparing this ‘disorder’ to learning disorders like a specific language impairment seems to be going too far. Before amusia can be declared a disability, further research must be done to determine whether lack of musical ability is actually detrimental in any way. If no disadvantages can be found of having amusia, then it is no more a disability than having poor fashion sense or bad handwriting."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 27,
+     "to": 31,
+     "head": "Questions 27–31",
+     "instr": [
+      "Choose the correct letter, A, B, C or D"
+     ],
+     "items": [
+      {
+       "n": 27,
+       "q": "What does the writer tell us about people with tone deafness (amusia) in the first paragraph?",
+       "options": {
+        "A": "They usually have hearing problems.",
+        "B": "Some can play a musical instrument very well.",
+        "C": "Some may be able to sing well-known melodies.",
+        "D": "They have several inabilities in regard to music."
+       }
+      },
+      {
+       "n": 28,
+       "q": "What is the writer doing in the second paragraph?",
+       "options": {
+        "A": "outlining some of the factors that cause amusia.",
+        "B": "summarising some findings about people with amusia.",
+        "C": "suggesting that people with amusia are disadvantaged.",
+        "D": "comparing the singing ability of amusia with their sense."
+       }
+      },
+      {
+       "n": 29,
+       "q": "What does the writer say about the relationship between language ability and musical ability?",
+       "options": {
+        "A": "People who are unable to speak can sometimes sing.",
+        "B": "People with amusia usually have language problems too.",
+        "C": "Speakers of tonal languages like Chinese rarely have amusia.",
+        "D": "People with amusia have difficulty recognizing people by their voices."
+       }
+      },
+      {
+       "n": 30,
+       "q": "In the third paragraph, the writer notes that most amusics are able to",
+       "options": {
+        "A": "learn how to sing in tune.",
+        "B": "identify a song by its tune.",
+        "C": "distinguish a sad tone from a happy tune.",
+        "D": "recognise when a singer is not singing in tune."
+       }
+      },
+      {
+       "n": 31,
+       "q": "What is the writer doing in the fourth paragraph?",
+       "options": {
+        "A": "claiming that amusics have problems in the auditory cortex.",
+        "B": "outlining progress in understanding the brains of amusics.",
+        "C": "proving that amusia is located in the temporal lobes.",
+        "D": "explaining why studies of hearing are difficult."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "from": 32,
+     "to": 35,
+     "head": "Questions 32–35",
+     "instr": [
+      "Do the following statements agree with the views of the writer in the Reading Passage?"
+     ],
+     "legend": [
+      [
+       "YES",
+       "if the statement agrees with the claims of the writer"
+      ],
+      [
+       "NO",
+       "if the statement contradicts the claims of the writer"
+      ],
+      [
+       "NOT GIVEN",
+       "if it is impossible to say what the writer thinks about this"
+      ]
+     ],
+     "labels": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 32,
+       "t": "Peretz’s research suggesting that amusia is a disorder is convincing."
+      },
+      {
+       "n": 33,
+       "t": "People with musical ability are happier than those without this ability."
+      },
+      {
+       "n": 34,
+       "t": "It is inappropriate to consider amusia as a real disorder."
+      },
+      {
+       "n": 35,
+       "t": "People with amusia often have bad handwriting."
+      }
+     ]
+    },
+    {
+     "type": "box",
+     "from": 36,
+     "to": 40,
+     "head": "Questions 36–40",
+     "instr": [
+      "Complete each sentence with the correct ending, A-H below"
+     ],
+     "boxTitle": "",
+     "options": {
+      "A": "an inability to hear when spoken language rises and falls.",
+      "B": "considered to be desirable.",
+      "C": "an inability to follow the beat of music.",
+      "D": "not a problem.",
+      "E": "not yet well understood.",
+      "F": "a result of injury to the mother.",
+      "G": "more marked that with other people.",
+      "H": "associated with intelligence."
+     },
+     "items": [
+      {
+       "n": 36,
+       "t": "The reason why some people are born with amusia is"
+      },
+      {
+       "n": 37,
+       "t": "One of the difficulties amusia experience is"
+      },
+      {
+       "n": 38,
+       "t": "For amusia, discrimination of meaning in speech is"
+      },
+      {
+       "n": 39,
+       "t": "Certain reactions in the brain of an amusic are"
+      },
+      {
+       "n": 40,
+       "t": "In most cultures, musical ability is"
+      }
+     ],
+     "after": false
+    }
+   ]
+  }
+ ]
+}

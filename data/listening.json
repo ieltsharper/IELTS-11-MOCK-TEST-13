@@ -1,0 +1,232 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 7,
+     "head": "Questions 1–7",
+     "instr": [
+      "Complete the form below.",
+      "Write <strong>ONE WORD AND/OR A NUMBER</strong> in each gap."
+     ],
+     "html": "<p class=\"n-title\"><strong>English courses for international students</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><td>Course available:</td><td>- writing in first term<br>- [[1]] in second term<br>- [[2]] and grammar throughout the year<br>- [[3]] cases during long vacation</td></tr><tr><td>Class sizes:</td><td>maximum capacity is [[4]]</td></tr><tr><td>Costs:</td><td>often paid by the [[5]]</td></tr><tr><td>Exams:</td><td>available in [[6]]</td></tr><tr><td>Enrollment:</td><td>must enroll by [[7]]</td></tr></table></div>"
+    },
+    {
+     "type": "multi",
+     "from": 8,
+     "to": 10,
+     "head": "Questions 8–10",
+     "instr": [
+      "Write <strong>THREE</strong> letters, <strong>A - G</strong>"
+     ],
+     "prompt": "Which THREE items does the student need to bring to the first class?",
+     "options": {
+      "A": "passport",
+      "B": "computer disk",
+      "C": "note from tutor",
+      "D": "notebook",
+      "E": "student identity card",
+      "F": "dictionary",
+      "G": "registration form"
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "select",
+     "from": 11,
+     "to": 14,
+     "head": "Questions 11–14",
+     "instr": [
+      "Label the map below.",
+      "Write the correct letter, <strong>A-I</strong>, next to Questions 11-14."
+     ],
+     "img": "img/elmsden-way.png",
+     "imgAlt": "Map of the Elmsden Way with places marked A to I",
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "items": [
+      {
+       "n": 11,
+       "t": "rock"
+      },
+      {
+       "n": 12,
+       "t": "Corley nature reserve"
+      },
+      {
+       "n": 13,
+       "t": "Ashington china factory"
+      },
+      {
+       "n": 14,
+       "t": "Langton forest"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "from": 15,
+     "to": 20,
+     "head": "Questions 15–20",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 15,
+       "q": "What warning does the speaker give about cycling on the Elmsden Way?",
+       "options": {
+        "A": "The roads usually have heavy traffic.",
+        "B": "Bad weather can cause problems.",
+        "C": "There may be animals on the cycle path."
+       }
+      },
+      {
+       "n": 16,
+       "q": "What does the speaker say about Elmsden Station?",
+       "options": {
+        "A": "It is a very busy station.",
+        "B": "It has been modernized.",
+        "C": "It reopened recently."
+       }
+      },
+      {
+       "n": 17,
+       "q": "In the Visitors’ Centre, people can",
+       "options": {
+        "A": "hire a bicycle.",
+        "B": "buy refreshments.",
+        "C": "learn about local history."
+       }
+      },
+      {
+       "n": 18,
+       "q": "If cyclists want to travel between Elmsden and Langton by train,",
+       "options": {
+        "A": "they need to book in advance.",
+        "B": "they have to travel at the weekend.",
+        "C": "they must pay an additional charge for their bicycle."
+       }
+      },
+      {
+       "n": 19,
+       "q": "What warning does the speaker give about walking to the River Elm?",
+       "options": {
+        "A": "It can take a long time to get back.",
+        "B": "There is nowhere to leave bicycles.",
+        "C": "The waterfall is inaccessible on foot."
+       }
+      },
+      {
+       "n": 20,
+       "q": "To find out about other cycle paths in the region, you can",
+       "options": {
+        "A": "look in the local newspaper.",
+        "B": "check the radio station website.",
+        "C": "ring up the national cycle network."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 21,
+     "to": 25,
+     "head": "Questions 21–25",
+     "instr": [
+      "Complete the table below.",
+      "Write <strong>NO MORE THAN ONE WORD OR A NUMBER</strong> in each gap."
+     ],
+     "html": "<div class=\"tablewrap\"><table class=\"qtable\"><tr><th></th><th>TIM</th><th>JANE</th></tr><tr><td>Day of arrival</td><td>Sunday</td><td>[[21]]</td></tr><tr><td>Subject</td><td>History</td><td>[[22]]</td></tr><tr><td>Number of books to read</td><td>[[23]]</td><td>[[24]]</td></tr><tr><td>Day of first lecture</td><td>Tuesday</td><td>[[25]]</td></tr></table></div>"
+    },
+    {
+     "type": "html",
+     "from": 26,
+     "to": 30,
+     "head": "Questions 26–30",
+     "instr": [
+      "Write <strong>NO MORE THAN THREE WORDS</strong> for each answer"
+     ],
+     "html": "<p class=\"short-q\">What is Jane’s study strategy in lectures? [[26]]</p><p class=\"short-q\">What is Tim’s study strategy for reading? [[27]]</p><p class=\"short-q\">What is the subject of Tim’s first lecture? [[28]]</p><p class=\"short-q\">What is the title of Tim’s first essay? [[29]]</p><p class=\"short-q\">What is the subject of Jane’s first essay? [[30]]</p>"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 32,
+     "head": "Questions 31–32",
+     "instr": [
+      "Complete the sentences below.",
+      "Write <strong>NO MORE THAN ONE WORD</strong> for each answer."
+     ],
+     "html": "<p>LED is a [[31]] for light-emitting diode.</p><p>H. J. Round discovered a [[32]] called electroluminescence.</p>"
+    },
+    {
+     "type": "multi",
+     "from": 33,
+     "to": 34,
+     "head": "Questions 33 and 34",
+     "instr": [
+      "Circle <strong>TWO</strong> letters: A-G."
+     ],
+     "prompt": "Which TWO of the following items included the first commercial LEDs?",
+     "options": {
+      "A": "TVs",
+      "B": "electronic test devices",
+      "C": "telephones",
+      "D": "interior lighting",
+      "E": "radios",
+      "F": "household appliances",
+      "G": "lab equipment"
+     }
+    },
+    {
+     "type": "html",
+     "from": 35,
+     "to": 40,
+     "head": "Questions 35–40",
+     "instr": [
+      "Complete the diagrams below.",
+      "Write <strong>NO MORE THAN THREE WORDS</strong> for each answer."
+     ],
+     "img": "img/led-diagrams.png",
+     "imgAlt": "Diagrams with gaps 35 to 40",
+     "html": "<div class=\"diagram-gaps\"><p>[[35]]</p><p>[[36]]</p><p>[[37]]</p><p>[[38]]</p><p>[[39]]</p><p>[[40]]</p></div>"
+    }
+   ]
+  }
+ ]
+}
