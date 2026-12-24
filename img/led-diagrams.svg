@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="780" viewBox="0 0 900 780" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="21" fill="#1f2933" text-anchor="middle">
+  <rect width="900" height="780" fill="#ffffff"/>
+
+  <!-- LED and the junction -->
+  <ellipse cx="130" cy="78" rx="100" ry="56" fill="#dbe6f7" stroke="#3b5b92" stroke-width="2"/>
+  <text x="130" y="92" font-size="40" font-weight="700">LED</text>
+  <path d="M248 66 H304 V52 L336 78 L304 104 V90 H248 Z" fill="#b9c9e6"/>
+  <rect x="354" y="18" width="520" height="120" rx="60" fill="#dbe6f7" stroke="#3b5b92" stroke-width="2"/>
+  <text x="614" y="70">A <tspan font-weight="700">35</tspan> ............... of semiconducting material</text>
+  <text x="614" y="104">+ impurities = a p-n-junction</text>
+
+  <!-- First process arrow -->
+  <path d="M20 240 H815 V222 L880 264 L815 306 V288 H20 L45 264 Z" fill="#cfdaef"/>
+  <g fill="#6c87bd" stroke="#3b5b92" stroke-width="2">
+    <circle cx="160" cy="264" r="11"/><circle cx="440" cy="264" r="11"/><circle cx="715" cy="264" r="11"/>
+  </g>
+  <text x="160" y="171">electron flows into</text>
+  <text x="160" y="198">the junction and</text>
+  <text x="160" y="225">meets a <tspan font-weight="700">36</tspan> ...............</text>
+  <text x="440" y="323">electron falls into</text>
+  <text x="440" y="350">lower energy level</text>
+  <text x="715" y="182">release energy in the</text>
+  <text x="715" y="209">form of a photon</text>
+
+  <!-- Second process arrow -->
+  <path d="M20 432 H815 V414 L880 456 L815 498 V480 H20 L45 456 Z" fill="#cfdaef"/>
+  <g fill="#6c87bd" stroke="#3b5b92" stroke-width="2">
+    <circle cx="160" cy="456" r="11"/><circle cx="440" cy="456" r="11"/>
+  </g>
+  <text x="160" y="390"><tspan font-weight="700">37</tspan> ............... of the</text>
+  <text x="160" y="417">light is emitted</text>
+  <text x="440" y="515">the energy gap of the materials</text>
+  <text x="440" y="542">controls the colour of the LED</text>
+
+  <!-- Blue LED and what it leads to -->
+  <path d="M290 600 H610 M450 578 V600" fill="none" stroke="#3b5b92" stroke-width="2"/>
+  <g fill="#b9c9e6" stroke="#3b5b92" stroke-width="2">
+    <rect x="335" y="558" width="230" height="30" rx="6"/>
+    <rect x="30" y="570" width="262" height="62" rx="6"/>
+    <rect x="608" y="570" width="262" height="62" rx="6"/>
+  </g>
+  <text x="450" y="580">leads to blue LED</text>
+  <text x="161" y="596" font-size="19">Gallium nitride or</text>
+  <text x="161" y="621" font-size="19">Indium gallium nitride</text>
+  <text x="739" y="596" font-size="19">+ red or green LED =</text>
+  <text x="739" y="621" font-size="19">white LED</text>
+
+  <!-- Three kinds -->
+  <g fill="#e6edf9" stroke="#3b5b92" stroke-width="1.5">
+    <rect x="30" y="644" width="262" height="128" rx="14"/>
+    <rect x="319" y="644" width="262" height="128" rx="14"/>
+    <rect x="608" y="644" width="262" height="128" rx="14"/>
+  </g>
+  <g font-size="23" font-weight="700">
+    <text x="161" y="672">White LED</text>
+    <text x="450" y="672">Near UV-emitters</text>
+    <text x="739" y="672">OLED</text>
+  </g>
+  <g fill="#ffffff" stroke="#3b5b92" stroke-width="1.5">
+    <rect x="42" y="682" width="238" height="40" rx="8"/>
+    <rect x="42" y="728" width="238" height="36" rx="8"/>
+  </g>
+  <text x="161" y="709" font-size="19">resulted from <tspan font-weight="700">38</tspan> ............</text>
+  <text x="161" y="753" font-size="19">phosphor-based</text>
+  <g font-size="19">
+    <text x="450" y="702">used to inspect</text>
+    <text x="450" y="727">anti-counterfeit</text>
+    <text x="450" y="756"><tspan font-weight="700">39</tspan> ............... in banknotes</text>
+    <text x="739" y="696">based on <tspan font-weight="700">40</tspan> ...............</text>
+    <text x="739" y="721">e.g. polymers are used in</text>
+    <text x="739" y="743">producing flexible</text>
+    <text x="739" y="765">visual displays.</text>
+  </g>
+</svg>

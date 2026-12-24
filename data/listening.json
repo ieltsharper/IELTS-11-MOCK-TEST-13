@@ -222,7 +222,7 @@
       "Complete the diagrams below.",
       "Write <strong>NO MORE THAN THREE WORDS</strong> for each answer."
      ],
-     "img": "img/led-diagrams.png",
+     "img": "img/led-diagrams.svg",
      "imgAlt": "Diagrams with gaps 35 to 40",
      "html": "<div class=\"diagram-gaps\"><p>[[35]]</p><p>[[36]]</p><p>[[37]]</p><p>[[38]]</p><p>[[39]]</p><p>[[40]]</p></div>"
     }
